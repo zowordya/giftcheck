@@ -1,0 +1,40 @@
+# Authentication state (contains sensitive cookies)
+auth_state.json
+
+# Output files
+valid/
+output/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+.kiro
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Botasaurus cache
+profiles/
+cache/

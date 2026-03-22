@@ -1,0 +1,21 @@
+# Claude Gift Link Checker Dependencies
+# Python 3.10+ required
+
+# Browser automation with anti-detect and Cloudflare bypass
+botasaurus>=4.0.0
+
+# Async HTTP client for API validation
+aiohttp>=3.9
+
+# Testing frameworks
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Property-based testing
+hypothesis==6.92.1
+
+# Logging (optional but recommended)
+loguru==0.7.2
+
+# Color output support
+colorama==0.4.6
